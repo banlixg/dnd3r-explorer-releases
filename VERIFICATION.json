@@ -1,0 +1,70 @@
+{
+  "app_version": "1.0.0",
+  "date": "2026-11-29",
+  "tests": {
+    "full_suite": 67,
+    "full_suite_exit": 0,
+    "actual_chm_database": true
+  },
+  "profiles": [
+    {
+      "name": "DND3R法术大全V1.16(可搜索）.chm",
+      "sha256": "6d8d295e2286cec81684fe6f985a6a4d9df9839d8b80ba734fefa9d71f124d4d",
+      "html": 331
+    },
+    {
+      "name": "【DND】3R 核心规则业问房规整合版2.11.chm",
+      "sha256": "45e4baa64716cd90a0ea37e52e898563a168b9357e917bb6e4322c44eab731c0",
+      "html": 204
+    },
+    {
+      "name": "【DND】3R扩展大全业问房规版2.49.chm",
+      "sha256": "fcaa25d00517b23d006e2f3fe55efef0affbd8a7fae4534b06db850087d6e9c3",
+      "html": 2685
+    }
+  ],
+  "installation": {
+    "install_exit": 0,
+    "minimal_path_selftest_exit": 0,
+    "overwrite_install_exit": 0,
+    "uninstall_exit": 0,
+    "install_folder_removed": true,
+    "personal_db_unchanged": true,
+    "correction_retained": true,
+    "browser_one_click_chm_import": true
+  },
+  "updates": {
+    "update_check": true,
+    "adapter_download_install": true,
+    "personal_override_retained": true,
+    "latest": "1.0.0",
+    "release_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/latest"
+  },
+  "artifacts": [
+    {
+      "name": "DND3R-Setup-v1.0.0.exe",
+      "bytes": 13374884,
+      "sha256": "5dc29b1bf62b839e03e308d6b8d9389f613d992d94524ed4fd730d7b9f97f066",
+      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/untagged-4aadeb58b549fa69c72e/DND3R-Setup-v1.0.0.exe"
+    },
+    {
+      "name": "DND3R-Portable-v1.0.0.zip",
+      "bytes": 16048232,
+      "sha256": "4ba075e49bc548be0a6190b65b6bd0f70e1695a721bcf195e6370eda7468bdbd",
+      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/untagged-4aadeb58b549fa69c72e/DND3R-Portable-v1.0.0.zip"
+    },
+    {
+      "name": "dnd3r-adapter-v1.json",
+      "bytes": 277,
+      "sha256": "57ec59c3f5109574b46711f21e01cf47e523677ee05570436b7ee5c1f0586e1c",
+      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/untagged-4aadeb58b549fa69c72e/dnd3r-adapter-v1.json"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 272,
+      "sha256": "f134d0ccefc01323069b92935b70309c63fd3146b043bed1c633542ba9223e75",
+      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/untagged-4aadeb58b549fa69c72e/SHA256SUMS.txt"
+    }
+  ],
+  "rule_data_bundled": false
+}
