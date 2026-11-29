@@ -1,0 +1,24 @@
+name: 索引纠错
+description: 自愿提供分类、标题、别名或切分问题；不要上传完整规则正文或数据库。
+title: '[纠错] '
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 程序及适配包版本
+    validations:
+      required: true
+  - type: textarea
+    id: metadata
+    attributes:
+      label: 软件“反馈预览”导出的索引元数据
+      description: 可粘贴 JSON 或附加导出文件。请勿附加 CHM、数据库、完整正文或本机绝对路径。
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 自愿反馈
+      options:
+        - label: 我检查了内容，愿意在本仓库公开这些索引纠错信息。
+          required: true
