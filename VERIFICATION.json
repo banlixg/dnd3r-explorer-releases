@@ -45,25 +45,25 @@
       "name": "DND3R-Setup-v1.0.0.exe",
       "bytes": 13374884,
       "sha256": "5dc29b1bf62b839e03e308d6b8d9389f613d992d94524ed4fd730d7b9f97f066",
-      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/untagged-4aadeb58b549fa69c72e/DND3R-Setup-v1.0.0.exe"
+      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/v1.0.0/DND3R-Setup-v1.0.0.exe"
     },
     {
       "name": "DND3R-Portable-v1.0.0.zip",
       "bytes": 16048232,
       "sha256": "4ba075e49bc548be0a6190b65b6bd0f70e1695a721bcf195e6370eda7468bdbd",
-      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/untagged-4aadeb58b549fa69c72e/DND3R-Portable-v1.0.0.zip"
+      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/v1.0.0/DND3R-Portable-v1.0.0.zip"
     },
     {
       "name": "dnd3r-adapter-v1.json",
       "bytes": 277,
       "sha256": "57ec59c3f5109574b46711f21e01cf47e523677ee05570436b7ee5c1f0586e1c",
-      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/untagged-4aadeb58b549fa69c72e/dnd3r-adapter-v1.json"
+      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/v1.0.0/dnd3r-adapter-v1.json"
     },
     {
       "name": "SHA256SUMS.txt",
       "bytes": 272,
       "sha256": "f134d0ccefc01323069b92935b70309c63fd3146b043bed1c633542ba9223e75",
-      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/untagged-4aadeb58b549fa69c72e/SHA256SUMS.txt"
+      "download_url": "https://github.com/banlixg/dnd3r-explorer-releases/releases/download/v1.0.0/SHA256SUMS.txt"
     }
   ],
   "rule_data_bundled": false
